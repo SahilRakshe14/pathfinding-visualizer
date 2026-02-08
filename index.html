@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pathfinding Algorithm Visualization</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Pathfinding Algorithm Visualization</h1>
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls">
+
+    <div class="control-row">
+      <label>Algorithm:</label>
+      <select id="algo">
+        <option value="bfs">Breadth-First Search</option>
+        <option value="dfs">Depth-First Search</option>
+        <option value="dijkstra">Dijkstra</option>
+      </select>
+
+      <button class="btn green">Set Start</button>
+      <button class="btn red">Set End</button>
+      <button class="btn dark">Add Walls</button>
+      <button class="btn blue" onclick="runSelected()">Visualize</button>
+      <button class="btn orange" onclick="clearBoard()">Clear Grid</button>
+    </div>
+
+    <div class="speed-row">
+      <span>Speed:</span>
+      <span class="slow">Slow</span>
+      <input type="range" min="5" max="100" value="30"
+             oninput="setSpeed(this.value)">
+      <span class="fast">Fast</span>
+    </div>
+
+  </div>
+
+  <!-- GRID -->
+  <div id="grid"></div>
+
+  <script src="script.js"></script>
+
+  <script>
+    function runSelected() {
+      const algo = document.getElementById("algo").value;
+      if (algo === "bfs") bfs();
+      if (algo === "dfs") dfs();
+      if (algo === "dijkstra") dijkstra();
+    }
+  </script>
+
+</body>
+</html>
