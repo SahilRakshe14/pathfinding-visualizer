@@ -3,7 +3,7 @@
 An interactive web application to visualize various pathfinding algorithms in action! This tool helps in understanding how algorithms like Dijkstra's find the shortest path between two points.
 
 ## Live Demo
-You can try the visualizer here: [तुमची GitHub Pages लिंक इथे पेस्ट करा]
+You can try the visualizer here:https://sahilrakshe14.github.io/pathfinding-visualizer/
 
 ## Features
 * **Interactive Grid:** Click and drag to create walls/obstacles.
